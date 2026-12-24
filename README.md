@@ -54,15 +54,15 @@ _Best-of lists about Task Runners written in Go._
 
 <details><summary><b><a href="https://github.com/go-task/task">task</a></b> (🥇38 ·  ⭐ 16K) - A fast, cross-platform build tool inspired by Make, designed for modern.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://images.icon-icons.com/510/PNG/512/heart_icon-icons.com_50374.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/go-task/task) (👨‍💻 270 · 🔀 960 · 📥 59M · 📦 930 · 📋 1.4K - 9% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/go-task/task) (👨‍💻 280 · 🔀 960 · 📥 61M · 📦 940 · 📋 1.4K - 8% open · ⏱️ 20.12.2026):
 
 	```
 	git clone https://github.com/go-task/task
 	```
 </details>
-<details><summary><b><a href="https://github.com/joerdav/xc">xc</a></b> (🥉18 ·  ⭐ 1.4K · 📈) - Markdown defined task runner. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://images.icon-icons.com/510/PNG/512/heart_icon-icons.com_50374.png" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/joerdav/xc">xc</a></b> (🥉18 ·  ⭐ 1.4K) - Markdown defined task runner. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://images.icon-icons.com/510/PNG/512/heart_icon-icons.com_50374.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/joerdav/xc) (👨‍💻 18 · 🔀 37 · 📥 110K · 📋 65 - 21% open · ⏱️ 18.09.2026):
+- [GitHub](https://github.com/joerdav/xc) (👨‍💻 18 · 🔀 38 · 📥 110K · 📋 65 - 21% open · ⏱️ 18.09.2026):
 
 	```
 	git clone https://github.com/joerdav/xc
@@ -76,9 +76,9 @@ _Best-of lists about Task Runners written in Go._
 
 _Best-of lists about Task Runners written in Rust._
 
-<details><summary><b><a href="https://github.com/jdx/mise">mise</a></b> (🥇39 ·  ⭐ 37K · 📈) - dev tools, env vars, task runner. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://images.icon-icons.com/510/PNG/512/heart_icon-icons.com_50374.png" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/jdx/mise">mise</a></b> (🥇39 ·  ⭐ 37K) - dev tools, env vars, task runner. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://images.icon-icons.com/510/PNG/512/heart_icon-icons.com_50374.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/jdx/mise) (👨‍💻 750 · 🔀 1.6K · 📥 12M · 📦 15 · 📋 2.2K - 0% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/jdx/mise) (👨‍💻 750 · 🔀 1.6K · 📥 10M · 📦 15 · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/jdx/mise
@@ -86,7 +86,7 @@ _Best-of lists about Task Runners written in Rust._
 </details>
 <details><summary><b><a href="https://github.com/jacobdeichert/mask">mask</a></b> (🥉19 ·  ⭐ 1.6K) - A CLI task runner defined by a simple markdown file. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://images.icon-icons.com/510/PNG/512/heart_icon-icons.com_50374.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/jacobdeichert/mask) (👨‍💻 18 · 🔀 56 · 📥 110K · 📦 41 · 📋 74 - 25% open · ⏱️ 28.10.2026):
+- [GitHub](https://github.com/jacobdeichert/mask) (👨‍💻 18 · 🔀 56 · 📥 120K · 📦 41 · 📋 74 - 25% open · ⏱️ 28.10.2026):
 
 	```
 	git clone https://github.com/jacobdeichert/mask
@@ -107,7 +107,7 @@ _Best-of lists about Task Runners written in Python._
 
 <details><summary><b><a href="https://github.com/nat-n/poethepoet">poethepoet</a></b> (🥇26 ·  ⭐ 2.1K) - A task runner that works well with poetry or uv. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/nat-n/poethepoet) (👨‍💻 47 · 🔀 80 · 📥 1.1K · 📦 8.1K · 📋 170 - 7% open · ⏱️ 14.10.2026):
+- [GitHub](https://github.com/nat-n/poethepoet) (👨‍💻 47 · 🔀 81 · 📥 1.3K · 📦 8.1K · 📋 170 - 7% open · ⏱️ 14.10.2026):
 
 	```
 	git clone https://github.com/nat-n/poethepoet
