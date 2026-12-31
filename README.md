@@ -52,9 +52,9 @@ This curated list contains 8 awesome open-source projects with a total of 100K s
 
 _Best-of lists about Task Runners written in Go._
 
-<details><summary><b><a href="https://github.com/go-task/task">task</a></b> (🥇38 ·  ⭐ 16K) - A fast, cross-platform build tool inspired by Make, designed for modern.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://images.icon-icons.com/510/PNG/512/heart_icon-icons.com_50374.png" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/go-task/task">task</a></b> (🥇38 ·  ⭐ 17K) - A fast, cross-platform build tool inspired by Make, designed for modern.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://images.icon-icons.com/510/PNG/512/heart_icon-icons.com_50374.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/go-task/task) (👨‍💻 280 · 🔀 960 · 📥 61M · 📦 940 · 📋 1.4K - 8% open · ⏱️ 20.12.2026):
+- [GitHub](https://github.com/go-task/task) (👨‍💻 280 · 🔀 970 · 📥 63M · 📦 950 · 📋 1.4K - 8% open · ⏱️ 25.12.2026):
 
 	```
 	git clone https://github.com/go-task/task
@@ -76,12 +76,20 @@ _Best-of lists about Task Runners written in Go._
 
 _Best-of lists about Task Runners written in Rust._
 
-<details><summary><b><a href="https://github.com/jdx/mise">mise</a></b> (🥇39 ·  ⭐ 37K) - dev tools, env vars, task runner. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://images.icon-icons.com/510/PNG/512/heart_icon-icons.com_50374.png" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/jdx/mise">mise</a></b> (🥇39 ·  ⭐ 38K) - dev tools, env vars, task runner. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://images.icon-icons.com/510/PNG/512/heart_icon-icons.com_50374.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/jdx/mise) (👨‍💻 750 · 🔀 1.6K · 📥 10M · 📦 15 · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/jdx/mise) (👨‍💻 750 · 🔀 1.6K · 📥 8.1M · 📦 15 · 📋 2.3K - 0% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/jdx/mise
+	```
+</details>
+<details><summary><b><a href="https://github.com/sagiegurari/cargo-make">cargo-make</a></b> (🥉31 ·  ⭐ 3K · 📈) - Rust task runner and build tool. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://www.google.com/s2/favicons?sz=64&domain=https://www.rust-lang.org" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/sagiegurari/cargo-make) (👨‍💻 90 · 🔀 150 · 📥 5.9M · 📦 140 · 📋 590 - 2% open · ⏱️ 31.12.2026):
+
+	```
+	git clone https://github.com/sagiegurari/cargo-make
 	```
 </details>
 <details><summary><b><a href="https://github.com/jacobdeichert/mask">mask</a></b> (🥉19 ·  ⭐ 1.6K) - A CLI task runner defined by a simple markdown file. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://images.icon-icons.com/510/PNG/512/heart_icon-icons.com_50374.png" style="display:inline;" width="13" height="13"></code></summary>
@@ -92,10 +100,9 @@ _Best-of lists about Task Runners written in Rust._
 	git clone https://github.com/jacobdeichert/mask
 	```
 </details>
-<details><summary>Show 2 hidden projects...</summary>
+<details><summary>Show 1 hidden projects...</summary>
 
 - <b><a href="https://github.com/casey/just">just</a></b> (🥈36 ·  ⭐ 37K) - Just a command runner. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">❗️CC0-1.0</a></code> <code><img src="https://images.icon-icons.com/510/PNG/512/heart_icon-icons.com_50374.png" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/sagiegurari/cargo-make">cargo-make</a></b> (🥉26 ·  ⭐ 3K · 💀) - Rust task runner and build tool. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://www.google.com/s2/favicons?sz=64&domain=https://www.rust-lang.org" style="display:inline;" width="13" height="13"></code>
 </details>
 <br>
 
@@ -107,7 +114,7 @@ _Best-of lists about Task Runners written in Python._
 
 <details><summary><b><a href="https://github.com/nat-n/poethepoet">poethepoet</a></b> (🥇26 ·  ⭐ 2.1K) - A task runner that works well with poetry or uv. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/nat-n/poethepoet) (👨‍💻 47 · 🔀 81 · 📥 1.3K · 📦 8.1K · 📋 170 - 7% open · ⏱️ 14.10.2026):
+- [GitHub](https://github.com/nat-n/poethepoet) (👨‍💻 47 · 🔀 86 · 📥 1.3K · 📦 8.1K · 📋 170 - 8% open · ⏱️ 14.10.2026):
 
 	```
 	git clone https://github.com/nat-n/poethepoet
